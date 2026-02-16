@@ -32,6 +32,12 @@ atmospi/
 
 React • Vite • Chart.js • Tailwind CSS • Open-Meteo API
 
+## Live Demo
+
+Published in Vercel
+
+[View live demo](https://atmospi-meteo.vercel.app/)
+
 ## Acknowledgments
 
 - Weather data provided by [Open-Meteo](https://open-meteo.com/)
