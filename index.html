@@ -1,0 +1,18 @@
+<!-- Vite yhdistää kaikki React-komponentit ja React on SPA, joten tätä index.html ei tarvitse muokata. Se lisää myös Tailwind CSS:n, ja päivittää selaimen automaattisesti -->
+<!-- React on siis SPA, eli Single Page Application. Kaikki toiminta tapahtuu App.jsx:ssä, index.html on vain pohja. React taas täyttää sen sisällön dynaamisesti. -->
+ <!-- Eli kirjoitetaan komponentteja (App.jsx), React renderöi ne HTML:ksi automaattisesti. -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AtmosPi</title>
+  </head>
+  <body>
+    <!-- Tämä on tyhjä div, React "kiinnittää" App.jsx:n sisällön siihen (eli AtmosPiApp) -->
+    <div id="root"></div>
+    <!-- tämä lataa main.jsx-tiedoston, joka puolestaan lataa App.jsx:n, joka renderöidään root-diviin -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
